@@ -1,0 +1,9 @@
+=== Clean en_to_ru vs. EN Patched (RU test) ===
+  Clean (en_to_ru)         | LAS:  89.74 | UAS:  92.83 | nsubj F1:  96.28 | obj F1:  94.12
+  Unpatched (en)           | LAS:  75.76 | UAS:  83.70 | nsubj F1:  87.21 | obj F1:  88.92
+  Patched (en + en_to_ru)  | LAS:  77.48 | UAS:  85.19 | nsubj F1:  88.44 | obj F1:  90.14
+
+=== Clean 0->RU vs. EN Patched (RU test) ===
+  Clean (ru)               | LAS:  89.18 | UAS:  92.21 | nsubj F1:  95.43 | obj F1:  93.00
+  Unpatched (en)           | LAS:  75.76 | UAS:  83.70 | nsubj F1:  87.21 | obj F1:  88.92
+  Patched (en + ru)        | LAS:  76.42 | UAS:  84.55 | nsubj F1:  87.13 | obj F1:  89.02
