@@ -1,0 +1,63 @@
+[0->EN] step 250/3000 | loss=1.1591 | dev UAS=69.32 LAS=65.12 nsubj_F1=86.12 obj_F1=85.38
+[0->EN] step 500/3000 | loss=0.7824 | dev UAS=88.86 LAS=85.67 nsubj_F1=96.44 obj_F1=92.74
+[0->EN] step 750/3000 | loss=0.3676 | dev UAS=91.40 LAS=88.72 nsubj_F1=97.19 obj_F1=94.21
+[0->EN] step 1000/3000 | loss=0.4122 | dev UAS=92.20 LAS=89.76 nsubj_F1=97.47 obj_F1=95.78
+[0->EN] step 1250/3000 | loss=0.4000 | dev UAS=92.90 LAS=90.69 nsubj_F1=97.74 obj_F1=95.87
+[0->EN] step 1500/3000 | loss=0.3591 | dev UAS=93.37 LAS=91.20 nsubj_F1=97.89 obj_F1=96.47
+[0->EN] step 1750/3000 | loss=0.1667 | dev UAS=93.74 LAS=91.66 nsubj_F1=97.89 obj_F1=96.70
+[0->EN] step 2000/3000 | loss=0.3243 | dev UAS=93.66 LAS=91.78 nsubj_F1=97.91 obj_F1=96.71
+[0->EN] step 2250/3000 | loss=0.2820 | dev UAS=93.85 LAS=92.01 nsubj_F1=97.88 obj_F1=96.43
+[0->EN] step 2500/3000 | loss=0.1898 | dev UAS=94.08 LAS=92.27 nsubj_F1=98.01 obj_F1=96.61
+[0->EN] step 2750/3000 | loss=0.1557 | dev UAS=94.10 LAS=92.34 nsubj_F1=98.15 obj_F1=96.87
+[0->EN] step 3000/3000 | loss=0.0440 | dev UAS=94.16 LAS=92.44 nsubj_F1=98.17 obj_F1=97.04
+[EN->RU] step 250/1500 | loss=0.4940 | dev UAS=90.89 LAS=87.66 nsubj_F1=96.65 obj_F1=92.08
+[EN->RU] step 500/1500 | loss=0.2659 | dev UAS=91.78 LAS=89.01 nsubj_F1=96.21 obj_F1=93.60
+[EN->RU] step 750/1500 | loss=0.1405 | dev UAS=91.62 LAS=89.06 nsubj_F1=96.34 obj_F1=94.56
+[EN->RU] step 1000/1500 | loss=0.1714 | dev UAS=92.16 LAS=89.59 nsubj_F1=96.44 obj_F1=95.52
+[EN->RU] step 1250/1500 | loss=0.2387 | dev UAS=92.35 LAS=89.92 nsubj_F1=96.43 obj_F1=94.47
+[EN->RU] step 1500/1500 | loss=0.1020 | dev UAS=92.54 LAS=90.12 nsubj_F1=96.49 obj_F1=95.36
+[0->RU] step 250/1500 | loss=0.6174 | dev UAS=81.95 LAS=78.11 nsubj_F1=92.76 obj_F1=84.30
+[0->RU] step 500/1500 | loss=0.3184 | dev UAS=89.19 LAS=86.32 nsubj_F1=95.30 obj_F1=91.68
+[0->RU] step 750/1500 | loss=0.3354 | dev UAS=90.52 LAS=87.91 nsubj_F1=95.88 obj_F1=93.78
+[0->RU] step 1000/1500 | loss=0.2641 | dev UAS=91.54 LAS=88.91 nsubj_F1=95.95 obj_F1=93.39
+[0->RU] step 1250/1500 | loss=0.2574 | dev UAS=91.68 LAS=89.26 nsubj_F1=96.18 obj_F1=94.15
+[0->RU] step 1500/1500 | loss=0.2219 | dev UAS=91.94 LAS=89.45 nsubj_F1=95.96 obj_F1=94.15
+
+=== Final Parser Evaluation Summary ===
+0->EN (EN test)            | UAS:  94.32 | LAS:  92.44 | nsubj F1:  98.19 | obj F1:  97.48
+0->EN zero-shot (RU test)  | UAS:  83.70 | LAS:  75.76 | nsubj F1:  87.21 | obj F1:  88.92
+EN->RU (RU test)           | UAS:  92.83 | LAS:  89.74 | nsubj F1:  96.28 | obj F1:  94.12
+0->RU (RU test)            | UAS:  92.21 | LAS:  89.18 | nsubj F1:  95.43 | obj F1:  93.00
+Identified 24 candidate heads (z_rel >= 1.0):
+  Layer 10, Head  3 | dW_EN->RU=0.000049 | dW_RU=0.000031 | rel=+0.000018 (z=+2.10)
+  Layer 10, Head  7 | dW_EN->RU=0.000049 | dW_RU=0.000034 | rel=+0.000015 (z=+1.99)
+  Layer  7, Head  2 | dW_EN->RU=0.000103 | dW_RU=0.000103 | rel=-0.000000 (z=+1.50)
+  Layer  1, Head  8 | dW_EN->RU=0.000021 | dW_RU=0.000024 | rel=-0.000003 (z=+1.42)
+  Layer  5, Head  6 | dW_EN->RU=0.000064 | dW_RU=0.000070 | rel=-0.000006 (z=+1.31)
+  Layer  0, Head  1 | dW_EN->RU=0.000025 | dW_RU=0.000032 | rel=-0.000007 (z=+1.28)
+  Layer  2, Head  5 | dW_EN->RU=0.000020 | dW_RU=0.000028 | rel=-0.000008 (z=+1.27)
+  Layer  0, Head  2 | dW_EN->RU=0.000023 | dW_RU=0.000031 | rel=-0.000009 (z=+1.24)
+  Layer  0, Head  4 | dW_EN->RU=0.000022 | dW_RU=0.000031 | rel=-0.000009 (z=+1.23)
+  Layer  0, Head  5 | dW_EN->RU=0.000027 | dW_RU=0.000036 | rel=-0.000010 (z=+1.20)
+  Layer  0, Head  7 | dW_EN->RU=0.000019 | dW_RU=0.000029 | rel=-0.000010 (z=+1.19)
+  Layer  6, Head  8 | dW_EN->RU=0.000052 | dW_RU=0.000063 | rel=-0.000011 (z=+1.17)
+  Layer  0, Head  9 | dW_EN->RU=0.000026 | dW_RU=0.000037 | rel=-0.000012 (z=+1.14)
+  Layer  0, Head 10 | dW_EN->RU=0.000020 | dW_RU=0.000032 | rel=-0.000012 (z=+1.13)
+  Layer  0, Head  3 | dW_EN->RU=0.000028 | dW_RU=0.000041 | rel=-0.000013 (z=+1.09)
+
+=== Top-5 Heads for en_role ===
+  w0         (mean=77.6%): (L4, H2): 92.4%, (L8, H1): 92.2%, (L6, H6): 91.9%, (L5, H9): 91.7%, (L5, H11): 91.6%
+  w_en       (mean=84.3%): (L11, H1): 99.6%, (L11, H2): 99.4%, (L11, H10): 99.2%, (L11, H4): 99.0%, (L8, H1): 98.5%
+
+=== Top-5 Heads for ru_case ===
+  w0         (mean=73.9%): (L8, H1): 94.8%, (L6, H6): 93.2%, (L10, H5): 92.1%, (L9, H9): 92.0%, (L9, H7): 91.2%
+  w_en       (mean=77.6%): (L9, H9): 94.8%, (L6, H6): 93.8%, (L10, H5): 93.6%, (L11, H10): 93.4%, (L8, H1): 93.4%
+  w_en_to_ru (mean=77.3%): (L9, H9): 95.7%, (L8, H5): 94.2%, (L6, H6): 94.2%, (L10, H5): 93.7%, (L11, H10): 93.5%
+  w_ru       (mean=77.8%): (L6, H6): 95.2%, (L11, H1): 95.2%, (L11, H2): 94.8%, (L10, H5): 94.4%, (L11, H10): 94.4%
+
+=== Top-5 Heads for ru_role ===
+  w0         (mean=74.9%): (L8, H1): 96.1%, (L6, H6): 95.1%, (L9, H9): 92.9%, (L5, H9): 92.3%, (L10, H5): 92.2%
+  w_en       (mean=79.6%): (L11, H1): 99.1%, (L11, H2): 98.6%, (L11, H10): 98.1%, (L11, H4): 98.0%, (L6, H6): 97.3%
+  w_en_to_ru (mean=79.5%): (L11, H1): 99.4%, (L11, H10): 99.3%, (L11, H2): 98.3%, (L9, H9): 98.2%, (L8, H1): 97.7%
+  w_ru       (mean=79.6%): (L11, H10): 98.7%, (L11, H1): 98.6%, (L11, H2): 98.6%, (L6, H6): 98.1%, (L9, H9): 97.6%
+
