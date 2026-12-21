@@ -1,5 +1,7 @@
 # Cross-Lingual Probing
 
+Fall 2026
+
 ## LING 486 Final Project
 
 This project studies how XLM-RoBERTa reconfigures attention heads when adapting
